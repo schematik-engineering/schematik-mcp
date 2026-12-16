@@ -43,3 +43,5 @@ We record which tool was called, the search words or page name, and which assist
 Questions or problems: support@schematik.io
 
 This repository holds the connector manifests and docs; the server itself is hosted by Schematik.
+
+[schematik.io](https://www.schematik.io) · [YouTube (@schematik-workshop)](https://www.youtube.com/@schematik-workshop)
